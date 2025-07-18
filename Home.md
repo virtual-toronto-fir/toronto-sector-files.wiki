@@ -39,11 +39,13 @@ There are two EuroScope profiles (`.prf` files) included with the Toronto Sector
 
 To avoid having to navigate to the installation folder every time you want to launch EuroScope, it is suggested that you create shortcuts for both `.prf` files and place the somewhere convenient, such as your Desktop or Documents folders.
 
-1. Double-click `CZYZ.prf` to launch EuroScope using the primary profile.
+1. Double-click `CZYZ.prf` to launch EuroScope using the primary profile. **The Primary profile must always be launched first.**
 2. WAIT for EuroScope to fully load. You should see this: <br> <p align="center"> <img src="figures/ES%20Window.png"  width="800"> </p> 
 3. When and only when the first window has fully loaded, double-click `CZYZ-Easy.prf` to launch another EuroScope window using the Easy profile.
 4. It is suggested that you split the two views half-and-half on your screen. To do this, right-click the Maximize icon and select `Left half` or `Right half`, as appropriate.
+<br> <p align="center"> <img src="figures/screenpos.png" width="150"> </p>
 5. When using multiple EuroScope windows, only one window is allowed to connect to VATSIM. The other windows 'proxy' everything through the main window.<br>The first window launched using the primary profile (`CZYZ.prf`) MUST be the main window. You must ensure the Proxy Server is running in the main window. To do this, in the main window, press `CONNECT`, look in the `Proxy Connection` section in the top right and ensure you see `Proxy listener is running` in the status.
+<br> <p align="center"> <img src="figures/proxy-listener.png" width="800"> </p>
 6. If the proxy listener is running, skip to the next step. If not, try to start it by pressing `Start Proxy Server` (normally EuroScope automatically starts it for the first window). If this fails, it means another EuroScope window is already running a proxy listener (many times, this is due to starting the Easy profile too early). Check the status of the proxy listener in each window and STOP all other listeners, then try again. If it still fails, you must stop any programs on your computer that use the proxy port `6410`.
 7. `Close` the Connect dialog in your main window.
 8. Open the `Connect` dialog in the SECONDARY window (the Easy profile). Fill all of the following fields:
@@ -51,8 +53,9 @@ To avoid having to navigate to the installation folder every time you want to la
   - Callsign: CZYZ_(your initials)_OBS (or the position you intend to connect with)
   - Real Name: Your name, which must be compliant with [VATSIM CoC A4(b)](https://vatsim.net/docs/policy/code-of-conduct#a-general-rules-of-conduct).
   - Certificate: Your VATSIM CID.
+<br> <p align="center"> <img src="figures/proxy-connect.png" width="800"> </p>
 9. Press `Connect`. This action does not connect you to VATSIM, it just links your EuroScope windows together. If done correctly, you should see a proxy icon replace the `CONNECT` button at the top of EuroScope, as shown below. If you see a message about setting a logoff time, cancel - you did not set the connection mode.
-10. Your EuroScope windows are now connected and you are ready to connect to the network. In the future, provided you always open the windows in the correct order and wait for the first window to fully start before launching others, all other EuroScope windows should automatically connect to the proxy server, indicated by the icon shown above. Thus, you generally shouldn't need to repeat steps 5-9 in the future.
+10. Your EuroScope windows are now connected, and you are ready to connect to the network. In the future, provided you always open the windows in the correct order and wait for the first window to fully start before launching others, all other EuroScope windows should automatically connect to the proxy server, indicated by the icon shown above. Thus, you generally shouldn't need to repeat steps 5-9 in the future.
 
 ## Get Connected
 1. If everything is set up correctly, the EuroScope window should look like this: 
@@ -61,6 +64,7 @@ To avoid having to navigate to the installation folder every time you want to la
 2. Use `CONNECT` button on the top-left of the MAIN window to connect to the network.  
 > [!IMPORTANT]  
 > For observing purposes, choose `CZYZ_OBS` in the `Callsign` dropdown and **CHANGE IT** to `CZYZ_XX_OBS` where XX are your initials. You can select `Save Profile` so you don't need to modify `CZYZ_OBS` every time you want to observe. Note that if you do this, you must Save `Login Profiles` when exiting EuroScope.
+
 Before connecting, ensure all of the following fields are correct:
   - Selection Connection Mode: Direct to VATSIM.
   - Callsign: `CZYZ_(your initials)_OBS` (or the position you intend to connect with). Always select a callsign using the dropdown, modifying it if necessary for relief or observing purposes. NEVER manually type a full callsign.
@@ -70,7 +74,7 @@ Before connecting, ensure all of the following fields are correct:
   - Facility: This is set automatically based on the Callsign selected from the dropdown. Therefore, it is imperative that you NEVER type a full callsign.
   - Rating: Your VATSIM Rating. If you are an S1, select `Ground/Delivery (STU1)`.
   - Server: `AUTOMATIC`. Do not use `SweatBox` unless told to by an Instructor.
-
+    <br> <p align="center"> <img src="figures/main-connect.png" width="800"> </p>
 Do not change any other fields in `Server connection`.
 
 3. Use `OPEN SCT` button on the top menu bar to switch between different views (`.asr` files). Additional views can be found by clicking the `open` button and navigating to the `asrfiles` folder under the installation directory.  <br> <p align="center"> <img src="figures/Open%20SCT%20Menu.png" width="300"> </p>
