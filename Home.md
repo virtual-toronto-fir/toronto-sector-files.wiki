@@ -31,10 +31,10 @@ Open the MSI installer and follow the Setup Wizard. The process is very straight
 An update package is provided for each new release of the sector files to avoid overwriting personal settings. The update package only contains files changed from the most recent release before it. 
 
 > [!WARNING]
-> You can only use the update package if you have the version of the sector files directly before the update package version. See the [list of releases](https://github.com/virtual-toronto-fir/toronto-sector-files/releases). <br>For example, if the three most recent releases are 2510, 2509 and 2508, the update package for 2510 is only valid for users of 2509.
+> You can only use the update package if you have the version of the sector files directly before the update package version. See the [list of releases](https://github.com/virtual-toronto-fir/toronto-sector-files/releases). <br>For example, if the three most recent releases are 2502.0.0, 2501.0.1 and 2501.0.0, the update package for 2502.0.0 is only valid for users of 2501.0.1.
 
 If you missed more than one update, you must either:
-- Install all update packages between your version and the current version in order (e.x. if you have 2508 and want to upgrade to 2510, install the update package for 2509, then 2510), or
+- Install all update packages between your version and the current version in chronological order (e.x. if you have 2501.0.0 and want to upgrade to 2502.0.0, install the update package for 2501.0.1, then 2502.0.0), or
 - Use the full package and overwrite everything (including your settings).
 
 To update, download the `update` package and extract all files from it to the installation directory (In this guide, the `CZYZ` folder) and replace when promoted.
