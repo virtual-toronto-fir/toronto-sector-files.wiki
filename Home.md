@@ -4,7 +4,7 @@ Welcome to the toronto-sector-files wiki!
 Each release contains a `full` package and an `update` package. The `full` package contains all the files and is usually used for the initial setup. The `update` package contains only the files that have been updated since the last release. 
 
 ## Removal of previous sector files
-If you have the previous type of Toronto Sector Files downloaded either directly from within EuroScope or from AeroNav, you will need to move them prior to starting. **If you do not have the old sector files installed, skip this section.**
+If you have the previous type of Toronto Sector Files downloaded either directly from within EuroScope or from AeroNav, you will need to move them prior to starting because the two sector file systems are incompatible with each other. **If you do not have the old sector files installed, skip this section.**
 1. Navigate to the EuroScope Sector Files folder by typing `%appdata%\EuroScope` in the File Explorer address bar and pressing Enter.
 2. If there is a `CZYZ` folder, rename it to something else (`CZYZold`) prior to continuing.
 
