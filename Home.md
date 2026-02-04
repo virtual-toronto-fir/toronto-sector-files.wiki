@@ -12,10 +12,13 @@ You may delete the `CZYZold` folder once you have successfully installed the new
 
 ## Initial Installation
 ### Prerequisites
-- [EuroScope MSI Installer](https://www.euroscope.hu/wp/installation/)  
-  Download the latest version under the `Download` section.  
+- [EuroScope MSI Installer](https://euroscope.hu/install/EuroScopeSetup.3.2.9.msi)  
+  Download EuroScope version 3.2.9 using the link above.  
 - [Toronto Sector File Full Package](https://github.com/virtual-toronto-fir/toronto-sector-files/releases/latest)  
   Download the latest release for `CZYZ-X.Y.Z-full.zip`.
+
+> [!WARNING]
+> EuroScope version 3.2.10 and 3.2.11 may not work with VATCAN situ plugin.
 
 ### EuroScope Installation
 Open the MSI installer and follow the Setup Wizard. The process is very straight forward and the installation location does not matter.
