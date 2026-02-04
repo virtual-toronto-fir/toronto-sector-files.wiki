@@ -18,7 +18,7 @@ You may delete the `CZYZold` folder once you have successfully installed the new
   Download the latest release for `CZYZ-X.Y.Z-full.zip`.
 
 > [!WARNING]
-> EuroScope version 3.2.10 and 3.2.11 may not work with VATCAN situ plugin.
+> EuroScope version 3.2.10 and 3.2.11 may not work with the VATCAN situ plugin.
 
 ### EuroScope Installation
 Open the MSI installer and follow the Setup Wizard. The process is very straight forward and the installation location does not matter.
