@@ -12,13 +12,13 @@ You may delete the `CZYZold` folder once you have successfully installed the new
 
 ## Initial Installation
 ### Prerequisites
-- [EuroScope MSI Installer](https://euroscope.hu/install/EuroScopeSetup.3.2.9.msi)  
-  Download EuroScope version 3.2.9 using the link above.  
+- EuroScope version 3.2.9  
+  Download the MSI installer for EuroScope v3.2.9 from the `#facility-announcements` channel in the FIR Discord. If you are logged in to Discord, [this link](https://discord.com/channels/952699491272753222/1390179008251166750/1513660340263714868) will take you directly there. If you are not in the FIR Discord, join it using [this link](https://discord.torontofir.ca) or the Discord logo on the [FIR Website](https://torontofir.ca). 
 - [Toronto Sector File Full Package](https://github.com/virtual-toronto-fir/toronto-sector-files/releases/latest)  
   Download the latest release for `CZYZ-X.Y.Z-full.zip`.
 
 > [!WARNING]
-> EuroScope version 3.2.10 and 3.2.11 may not work with the VATCAN situ plugin.
+> Do not use any version of EuroScope newer than 3.2.9. This will cause one of the plugins to crash. 
 
 ### EuroScope Installation
 Open the MSI installer and follow the Setup Wizard. The process is very straight forward and the installation location does not matter.
