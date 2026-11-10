@@ -12,7 +12,7 @@ You may delete the `CZYZold` folder once you have successfully installed the new
 
 ## Initial Installation
 ### Prerequisites
-- EuroScope version 3.2.9  
+- **EuroScope version 3.2.9**  
   Download the MSI installer for EuroScope v3.2.9 from the `#facility-announcements` channel in the FIR Discord. If you are logged in to Discord, [this link](https://discord.com/channels/952699491272753222/1390179008251166750/1513660340263714868) will take you directly there. If you are not in the FIR Discord, join it using [this link](https://discord.torontofir.ca) or the Discord logo on the [FIR Website](https://torontofir.ca). 
 - [Toronto Sector File Full Package](https://github.com/virtual-toronto-fir/toronto-sector-files/releases/latest)  
   Download the latest release for `CZYZ-X.Y.Z-full.zip`.
